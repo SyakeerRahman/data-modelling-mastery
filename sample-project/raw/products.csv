@@ -1,0 +1,11 @@
+product_id,sku,name,category,department,unit_price_usd
+P200,SKU-CER-001,Ceramic Mug,Drinkware,Kitchen,12.50
+P201,SKU-CER-002,Ceramic Bowl,Tableware,Kitchen,18.00
+P202,SKU-WOO-001,Walnut Cutting Board,Boards,Kitchen,42.00
+P203,SKU-TEX-001,Linen Tea Towel,Textiles,Kitchen,14.00
+P204,SKU-CAN-001,Soy Candle - Cedar,Candles,Home,22.00
+P205,SKU-CAN-002,Soy Candle - Lavender,Candles,Home,22.00
+P206,SKU-VAS-001,Stoneware Vase Small,Decor,Home,28.00
+P207,SKU-VAS-002,Stoneware Vase Large,Decor,Home,48.00
+P208,SKU-LIN-001,Cotton Throw Blanket,Textiles,Home,65.00
+P209,SKU-BOO-001,Recipe Notebook,Stationery,Office,16.00

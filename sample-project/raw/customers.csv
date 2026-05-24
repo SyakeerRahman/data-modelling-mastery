@@ -1,0 +1,11 @@
+customer_id,email,first_name,last_name,country,signup_date
+C100,ada@example.com,Ada,Lovelace,UK,2023-01-12
+C101,grace@example.com,Grace,Hopper,US,2023-02-04
+C102,linus@example.com,Linus,Torvalds,FI,2023-03-21
+C103,kat@example.com,Katherine,Johnson,US,2023-05-09
+C104,alan@example.com,Alan,Turing,UK,2023-06-30
+C105,margaret@example.com,Margaret,Hamilton,US,2023-07-18
+C106,radia@example.com,Radia,Perlman,US,2023-09-02
+C107,donald@example.com,Donald,Knuth,US,2023-10-14
+C108,barbara@example.com,Barbara,Liskov,US,2023-12-01
+C109,tim@example.com,Tim,Berners-Lee,UK,2024-01-25
